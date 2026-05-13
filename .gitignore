@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.idea/
+*.sublime-*
+
+# Temp files
+*.tmp
+*.log
+*.bak
+
+# Local config (should not be in repo)
+.local/
+.cache/
